@@ -1,10 +1,6 @@
 # Sheriff Oladimeji - Software Engineer👨‍💻
 <div >
 
-<img src="https://www.gitskins.com/api/readme-reference/hero?username=sheriff-oladimeji&theme=neon&role=Full-stack%20engineer&location=Nigeria&v=readme-reference-2" width="100%" alt="Sheriff  Oladimeji  profile banner" />
-
-<br/>
-
 <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=Orbitron&weight=600&size=26&pause=900&color=7DF9FF&center=true&vCenter=true&width=900&height=66&lines=Full-stack%20engineer;Building%20Morso%E2%86%92AI%20app%20that%20turns%20any%20topic%20into%20bite-sized%20lessons%20in%2030%20seconds.;Building%20with%20TypeScript%20%C2%B7%20JavaScript%20%C2%B7%20Python;Always%20coding%20%C2%B7%20learning%20%C2%B7%20shipping%20%F0%9F%9A%80" alt="" /></a>
 
 
